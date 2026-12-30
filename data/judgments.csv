@@ -1,0 +1,17 @@
+decision_maker,criterion,comparison_with_reference,attribute_precision,weight_confidence,crisp_weight
+DM1,Memorable experiences,1.0,High,Medium,0.3376
+DM1,Climate,5.0,High,Medium,0.0715
+DM1,Romance,7.0,Medium,Medium,0.0517
+DM1,Scenery,4.0,Medium,Medium,0.0885
+DM1,Comfort and logistics,2.0,High,Medium,0.1752
+DM1,Gastronomy,8.0,Medium,Medium,0.0453
+DM1,Rest,3.0,Medium,Medium,0.1151
+DM1,COST,3.0,High,Medium,0.1151
+DM2,Memorable experiences,2.0,High,Medium,0.1558
+DM2,Climate,5.0,Medium,Medium,0.0637
+DM2,Romance,2.0,High,Medium,0.1558
+DM2,Scenery,5.0,Medium,Medium,0.0637
+DM2,Comfort and logistics,2.0,High,Medium,0.1558
+DM2,Gastronomy,9.0,High,Medium,0.0366
+DM2,Rest,5.0,Medium,Medium,0.0637
+DM2,COST,1.0,High,Medium,0.3047

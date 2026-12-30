@@ -1,0 +1,97 @@
+{
+  "app": "E-PROM",
+  "config_version": 1,
+  "saved_at": "2026-12-29T22:31:17",
+  "criteria": [
+    {
+      "name": "Memorable experiences",
+      "type": "Ordinal",
+      "direction": "Maximize",
+      "preference": "Level",
+      "q": 0.5,
+      "p": 1.5,
+      "scale": 9,
+      "mc_variation_pct": 20.0
+    },
+    {
+      "name": "Climate",
+      "type": "Ordinal",
+      "direction": "Maximize",
+      "preference": "Level",
+      "q": 0.5,
+      "p": 1.5,
+      "scale": 9,
+      "mc_variation_pct": 20.0
+    },
+    {
+      "name": "Romance",
+      "type": "Ordinal",
+      "direction": "Maximize",
+      "preference": "Level",
+      "q": 0.5,
+      "p": 1.5,
+      "scale": 9,
+      "mc_variation_pct": 20.0
+    },
+    {
+      "name": "Scenery",
+      "type": "Ordinal",
+      "direction": "Maximize",
+      "preference": "Level",
+      "q": 0.5,
+      "p": 1.5,
+      "scale": 9,
+      "mc_variation_pct": 20.0
+    },
+    {
+      "name": "Comfort and logistics",
+      "type": "Ordinal",
+      "direction": "Maximize",
+      "preference": "Level",
+      "q": 0.5,
+      "p": 1.5,
+      "scale": 9,
+      "mc_variation_pct": 20.0
+    },
+    {
+      "name": "Gastronomy",
+      "type": "Ordinal",
+      "direction": "Maximize",
+      "preference": "Level",
+      "q": 0.5,
+      "p": 1.5,
+      "scale": 9,
+      "mc_variation_pct": 20.0
+    },
+    {
+      "name": "Rest",
+      "type": "Ordinal",
+      "direction": "Maximize",
+      "preference": "Level",
+      "q": 0.5,
+      "p": 1.5,
+      "scale": 9,
+      "mc_variation_pct": 20.0
+    },
+    {
+      "name": "COST",
+      "type": "Continuous",
+      "direction": "Minimize",
+      "preference": "Linear",
+      "q": 1000.0,
+      "p": 3000.0,
+      "scale": null,
+      "mc_variation_pct": 20.0
+    }
+  ],
+  "decision_makers": {
+    "DM1": 1.0,
+    "DM2": 1.0
+  },
+  "monte_carlo": {
+    "n_mc": 2000,
+    "seed": 42,
+    "weight_sampling": "panel",
+    "ordinal_sampling": "pooled"
+  }
+}

@@ -1,0 +1,8 @@
+only Memorable experiences 91.6 A2 7.6
+only Climate 100.0 A1 0.0
+only Romance 100.0 A1 0.0
+only Scenery 100.0 A1 0.0
+only Comfort and logistics 99.7 A2 0.3
+only Gastronomy 100.0 A1 0.0
+only Rest 100.0 A1 0.0
+only COST 87.0 A2 13.0

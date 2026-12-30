@@ -1,0 +1,21 @@
+decision_maker,id,destination,Memorable experiences,Climate,Romance,Scenery,Comfort and logistics,Gastronomy,Rest,COST
+DM1,A1,Switzerland - 7 nights,9,9,9,9,5,5,6,40000
+DM1,A2,Vienna + Budapest - 4 + 4 nights,7,8,8,6,7,8,7,32000
+DM1,A3,Caribbean cruise - 7 + 3 nights,5,3,8,6,8,9,9,30000
+DM1,A4,Rome + region/Venice - 4 + 4 nights,8,8,9,8,7,9,6,31000
+DM1,A5,Chile - 8 nights,7,6,6,8,5,6,5,23000
+DM1,A6,Northeast Brazil - 8 nights,5,5,6,5,8,8,9,19000
+DM1,A7,Germany - 8 nights,5,7,5,5,5,6,6,32000
+DM1,A8,Dolomites - 8 nights,9,7,8,8,3,5,5,35000
+DM1,A9,Turkey - 8 nights,7,6,7,7,6,6,6,29000
+DM1,A10,Croatia - 8 nights,7,5,8,8,5,7,6,32000
+DM2,A1,Switzerland - 7 nights,9,9,9,9,6,6,7,45000
+DM2,A2,Vienna + Budapest - 4 + 4 nights,9,8,9,8,8,8,7,35000
+DM2,A3,Caribbean cruise - 7 + 3 nights,9,3,7,8,9,9,9,32000
+DM2,A4,Rome + region/Venice - 4 + 4 nights,9,6,9,9,7,8,6,33000
+DM2,A5,Chile - 8 nights,8,7,7,9,7,8,6,25000
+DM2,A6,Northeast Brazil - 8 nights,6,7,6,6,7,7,9,20000
+DM2,A7,Germany - 8 nights,5,5,4,4,6,5,7,34000
+DM2,A8,Dolomites - 8 nights,9,7,9,9,4,5,5,38000
+DM2,A9,Turkey - 8 nights,7,6,6,7,5,5,6,31000
+DM2,A10,Croatia - 8 nights,8,5,7,7,7,6,6,32000
